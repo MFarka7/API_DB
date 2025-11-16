@@ -34,15 +34,3 @@ where u.email='leanna2@hotmail.com';
 
 
 
-
-
-
-
-select *
-from public."user" u
-join public."BankAccount" ba on u.id =ba."userId"
-join public."Transaction" t on t."toBankId"= ba.id 
-where u.email='judy63@gmail.com';
-
-
-
